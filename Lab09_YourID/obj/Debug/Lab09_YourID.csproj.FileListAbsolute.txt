@@ -1,0 +1,26 @@
+E:\Assignment\Lab09_YourID\bin\Debug\Lab09_YourID.exe.config
+E:\Assignment\Lab09_YourID\bin\Debug\Lab09_YourID.exe
+E:\Assignment\Lab09_YourID\bin\Debug\Lab09_YourID.pdb
+E:\Assignment\Lab09_YourID\obj\Debug\Lab09_YourID.csproj.AssemblyReference.cache
+E:\Assignment\Lab09_YourID\obj\Debug\ShopEase.LoginForm.resources
+E:\Assignment\Lab09_YourID\obj\Debug\ShopEase.RegisterForm.resources
+E:\Assignment\Lab09_YourID\obj\Debug\ShopEase.CustomerForm.resources
+E:\Assignment\Lab09_YourID\obj\Debug\ShopEase.ShopOwnerForm.resources
+E:\Assignment\Lab09_YourID\obj\Debug\ShopEase.SuperAdminForm.resources
+E:\Assignment\Lab09_YourID\obj\Debug\Lab09_YourID.csproj.GenerateResource.cache
+E:\Assignment\Lab09_YourID\obj\Debug\Lab09_YourID.csproj.CoreCompileInputs.cache
+E:\Assignment\Lab09_YourID\obj\Debug\Lab09_YourID.exe
+E:\Assignment\Lab09_YourID\obj\Debug\Lab09_YourID.pdb
+E:\C# project\Assignment 2\Lab09_YourID\bin\Debug\Lab09_YourID.exe.config
+E:\C# project\Assignment 2\Lab09_YourID\bin\Debug\Lab09_YourID.exe
+E:\C# project\Assignment 2\Lab09_YourID\bin\Debug\Lab09_YourID.pdb
+E:\C# project\Assignment 2\Lab09_YourID\obj\Debug\Lab09_YourID.csproj.AssemblyReference.cache
+E:\C# project\Assignment 2\Lab09_YourID\obj\Debug\ShopEase.LoginForm.resources
+E:\C# project\Assignment 2\Lab09_YourID\obj\Debug\ShopEase.RegisterForm.resources
+E:\C# project\Assignment 2\Lab09_YourID\obj\Debug\ShopEase.CustomerForm.resources
+E:\C# project\Assignment 2\Lab09_YourID\obj\Debug\ShopEase.ShopOwnerForm.resources
+E:\C# project\Assignment 2\Lab09_YourID\obj\Debug\ShopEase.SuperAdminForm.resources
+E:\C# project\Assignment 2\Lab09_YourID\obj\Debug\Lab09_YourID.csproj.GenerateResource.cache
+E:\C# project\Assignment 2\Lab09_YourID\obj\Debug\Lab09_YourID.csproj.CoreCompileInputs.cache
+E:\C# project\Assignment 2\Lab09_YourID\obj\Debug\Lab09_YourID.exe
+E:\C# project\Assignment 2\Lab09_YourID\obj\Debug\Lab09_YourID.pdb
